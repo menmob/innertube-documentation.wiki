@@ -32,7 +32,7 @@ The only param I know is `wgYCCAA=` which is to show unavailable videos in playl
 Continuation and params are protobuf objects coded in base64. I don't know much about the params inside of these, but you can decode them like any other protobuf object. Continuation has a second protobuf object in base64 inside of the first one for params.
 
 
-browseId can be a videoId, channelId, or a custom pre-defined string.
+browseId can be a video ID, channel ID, playlist ID, or a custom pre-defined string.
 
 These custom strings include:
  - FEwhat_to_watch
