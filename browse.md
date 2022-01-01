@@ -59,3 +59,6 @@ These custom strings include:
 browseId's are commonly returned in other routes in order to reference videos, channels, or menu interactions(?).
 
 To get the browseId for a channel's uploaded playlist, change the first 'UC' to 'UU', and then add 'VL' in front of that.
+
+##Responses
+TBD
