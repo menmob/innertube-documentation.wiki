@@ -6,29 +6,30 @@ The body format is:
 
 ```json
 {
-	"context": {
-		"client": {
-			"clientName": "WEB",
-			"clientVersion": "2.20211129.09.00"
-		}
-	},
-	"browseId": "{ID}",
-	"params": "{PARAM}"
+  "context": {
+    "client": {
+      "clientName": "WEB",
+      "clientVersion": "2.20211129.09.00"
+    }
+  },
+  "browseId": "{ID}",
+  "params": "{PARAM}"
 }
+
 ```
 
 The secondary format is:
 
 ```json
 {
-	"context": {
-		"client": {
-			"clientName": "WEB",
-			"clientVersion": "2.20211129.09.00"
-		}
-	},
-	"continuation": "{CONT}",
-	"params": "{PARAM}"
+  "context": {
+    "client": {
+      "clientName": "WEB",
+      "clientVersion": "2.20211129.09.00"
+    }
+  },
+  "continuation": "{CONT}",
+  "params": "{PARAM}"
 }
 ```
 
