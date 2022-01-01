@@ -3,7 +3,7 @@
 This is the endpoint which provides data for the guide menus.
 
 The body format is:
-{
+`{
 	"context": {
 		"client": {
 			"clientName": "WEB",
@@ -12,11 +12,11 @@ The body format is:
 	},
 	"browseId": "{ID}",
 	"params": "{PARAM}"
-}
+}`
 
 The secondary format is:
 
-{
+`{
 	"context": {
 		"client": {
 			"clientName": "WEB",
@@ -25,7 +25,7 @@ The secondary format is:
 	},
 	"continuation": "{CONT}",
 	"params": "{PARAM}"
-{
+}`
 
 The only param I know is `wgYCCAA=` which is to show unavailable videos in playlists (or other lists, not sure)
 
