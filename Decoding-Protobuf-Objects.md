@@ -1,4 +1,4 @@
-# Examples
+# Examples Of Objects
 Show unavailable videos on `browse`: `wgYCCAA=`
 
 Continuation token for playlists on `browse`: `4qmFsgJNEhpWTFVVQ3YxUGQyNG9QRXJ3NVM3ekpXbHRuURoUQ0FGNkJsQlVPa05IVWNJR0FnZ0GaAhhVVUN2MVBkMjRvUEVydzVTN3pKV2x0blE%3D`
@@ -17,4 +17,20 @@ In the params protobuf object, which is stored at index 3 in the main continuati
 
 The page protobuf object, which is stored at index 15 of the params object (and again it is initially coded in base64), is a bit odd. It has `PT:` added to the beginning of the base64 encoded object. You can safely remove this to be able to decode the page object. Once it is coded, Innertube removes the `=` character entirely (does NOT replace it), and replaces `+` and `/` with `_`.
 
-
+# Examples of Decoded Objects
+## Playlist Continuation Token
+```json{
+	"80226972": {
+		"2": "VLUUCv1Pd24oPErw5S7zJWltnQ",
+		"3": {
+			"1": 1,
+			"15": {
+				"1": 100
+			},
+			"104": {
+				"1": 0
+			}
+		},
+		"35": "UUCv1Pd24oPErw5S7zJWltnQ"
+	}
+}```
