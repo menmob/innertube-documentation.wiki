@@ -11,5 +11,10 @@ Continuation token for playlists on `browse`: `4qmFsgJNEhpWTFVVQ3YxUGQyNG9QRXJ3N
 ## Character Replacements
 Innertube will replace certain parts of the base64 encoding with different characters.
 ### Playlist Continuation
+In the main continuation token, the base64 character `=` (which is padding) will be replaced with the URL encoding of `=`, which is `%3D`. Note that this is _not_ a token used in a URL as far as I know.
+
+In the params protobuf object, which is stored at index 3 in the main continuation token (and is coded in base64 initially), the `=` is replaced the same way, and `/` is replaced with `_`. I assume this is again due to URL encoding. 
+
+The page protobuf object, which is stored at index 15 of the params object (and again it is initially coded in base64), is a bit odd. It has `PT:` added to the beginning of the base64 encoded object. You can safely remove this to be able to decode the page object. Once it is coded, Innertube removes the `=` character entirely (does NOT replace it), and replaces `+` and `/` with `_`.
 
 
