@@ -25,7 +25,7 @@ The secondary format is:
 	},
 	"continuation": "{CONT}",
 	"params": "{PARAM}"
-```
+{```
 
 The only param I know is `wgYCCAA=` which is to show unavailable videos in playlists (or other lists, not sure)
 
