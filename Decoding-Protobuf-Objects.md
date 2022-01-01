@@ -19,7 +19,7 @@ The page protobuf object, which is stored at index 15 of the params object (and 
 
 # Examples of Decoded Objects
 ## Playlist Continuation Token
-```json{
+```json {
 	"80226972": {
 		"2": "VLUUCv1Pd24oPErw5S7zJWltnQ",
 		"3": {
