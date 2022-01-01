@@ -22,6 +22,10 @@ The page protobuf object, which is stored at index 15 of the params object (and 
 
 !!This is not how it is encoded, it is just an idea of how data is formatted in the token!!
 
+Also note: The page number in this is the *last* number of the video you will get in the playlist. If you set 100, you will get videos 1-100, not 100-200 like you would expect generally.
+
+Assuming PageNumber is a multiple of 100, PageOffsetNumber is PageNumber % 100.
+
 ```json 
 {
 	"UnknownRandomNumber": {
