@@ -3,7 +3,7 @@
 This is the endpoint which provides data for the guide menus.
 
 The body format is:
-```json{
+```{
 	"context": {
 		"client": {
 			"clientName": "WEB",
@@ -16,7 +16,7 @@ The body format is:
 
 The secondary format is:
 
-```json{
+```{
 	"context": {
 		"client": {
 			"clientName": "WEB",
