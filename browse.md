@@ -60,5 +60,5 @@ browseId's are commonly returned in other routes in order to reference videos, c
 
 To get the browseId for a channel's uploaded playlist, change the first 'UC' to 'UU', and then add 'VL' in front of that.
 
-##Responses
+## Responses
 TBD
