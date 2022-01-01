@@ -24,17 +24,17 @@ The page protobuf object, which is stored at index 15 of the params object (and 
 
 ```json 
 {
-	"80226972": {
-		"2": "VLUUCv1Pd24oPErw5S7zJWltnQ",
+	"UnknownRandomNumber": {
+		"browseId": "VLUUCv1Pd24oPErw5S7zJWltnQ",
 		"3": {
-			"1": 1,
-			"15": {
-				"1": 100
+			"PageOffsetNumber": 1,
+			"PageConfig": {
+				"PageNumber": 100
 			},
-			"104": {
+			"UnknownSetting": {
 				"1": 0
 			}
 		},
-		"35": "UUCv1Pd24oPErw5S7zJWltnQ"
+		"playlistId": "UUCv1Pd24oPErw5S7zJWltnQ"
 	}
 }
