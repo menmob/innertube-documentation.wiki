@@ -20,6 +20,37 @@ The page protobuf object, which is stored at index 15 of the params object (and 
 # Examples of Decoded Objects
 ## Playlist Continuation Token
 
+### Continuation Object
+
+```json
+{
+    "80226972": {
+        "2": "VLUUCv1Pd24oPErw5S7zJWltnQ",
+        "3": "CAF6BlBUOkNHUcIGAggA",
+        "35": "UUCv1Pd24oPErw5S7zJWltnQ"
+    }
+}
+```
+
+### Param Object
+```json
+{
+    "1": 1,
+    "15": "PT:CGQ",
+    "104": {
+        "1": 0
+    }
+}
+```
+
+### Page Object
+
+```json
+{
+    "1": 100
+}
+```
+### Full Thing
 !!This is not how it is encoded, it is just an idea of how data is formatted in the token!!
 
 Also note: The page number in this is the *last* number of the video you will get in the playlist. If you set 100, you will get videos 1-100, not 100-200 like you would expect generally.
