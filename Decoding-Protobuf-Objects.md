@@ -1,4 +1,6 @@
 ## Examples
+Show unavailable videos on `browse`: `wgYCCAA=`
+Continuation token for playlists on `browse`: `4qmFsgJNEhpWTFVVQ3YxUGQyNG9QRXJ3NVM3ekpXbHRuURoUQ0FGNkJsQlVPa05IVWNJR0FnZ0GaAhhVVUN2MVBkMjRvUEVydzVTN3pKV2x0blE%3D`
 
 ## Cyberchef
 
