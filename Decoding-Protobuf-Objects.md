@@ -28,17 +28,19 @@ Assuming PageNumber is a multiple of 100, PageOffsetNumber is PageNumber % 100.
 
 ```json 
 {
-	"UnknownRandomNumber": {
-		"browseId": "VLUUCv1Pd24oPErw5S7zJWltnQ",
-		"3": {
-			"PageOffsetNumber": 1,
-			"PageConfig": {
-				"PageNumber": 100
-			},
-			"UnknownSetting": {
-				"1": 0
-			}
-		},
-		"playlistId": "UUCv1Pd24oPErw5S7zJWltnQ"
-	}
+  "UnknownRandomNumber": {
+    "browseId": "VLUUCv1Pd24oPErw5S7zJWltnQ",
+    "3": {
+      "PageOffsetNumber": 1,
+      "PageConfig": {
+        "PageNumber": 100
+      },
+      "UnknownSetting": {
+        "1": 0
+      }
+    },
+    "playlistId": "UUCv1Pd24oPErw5S7zJWltnQ"
+  }
 }
+
+```
